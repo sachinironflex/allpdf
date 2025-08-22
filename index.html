@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Combined PDFs - SGS Exam Cracker</title>
+<style>
+  body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px;
+  }
+
+  h1 {
+    font-size: 2.5em;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+    margin-bottom: 30px;
+  }
+
+  .pdf-container {
+    max-width: 900px;
+    margin: auto;
+    max-height: 600px; /* scrollable height */
+    overflow-y: auto;
+    padding-right: 10px;
+  }
+
+  .pdf-card {
+    background: rgba(255,255,255,0.05);
+    border-left: 4px solid #0ff;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0,255,255,0.3);
+  }
+
+  .pdf-card h2 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: #0ff;
+    text-shadow: 0 0 6px #0ff;
+  }
+
+  .pdf-card p {
+    margin-bottom: 15px;
+    color: #ddd;
+  }
+
+  .btn {
+    display: inline-block;
+    margin: 5px 10px 0 0;
+    padding: 12px 20px;
+    background: #0ff;
+    color: #000;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 0 15px #0ff, 0 0 25px #0ff;
+  }
+
+  .note {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #aaa;
+  }
+</style>
+</head>
+<body>
+
+<h1>📚 Combined PDFs</h1>
+<p style="text-align:center; color:#ccc;">All important PDFs for SSC, Railway, Banking, Police & State Exams</p>
+
+<div class="pdf-container">
+
+  <div class="pdf-card">
+    <h2>Example PDF: All India Exam Study Material</h2>
+    <p>This combined PDF includes previous year papers, important notes, and practice material for SSC, Railway, Banking & State exams.</p>
+    <a href="https://drive.google.com/file/d/1txNT9VofPITlAmQ3pXcyiBN617cI3jsT/view?usp=sharing" target="_blank" class="btn">👁 View PDF</a>
+    <a href="https://drive.google.com/uc?export=download&id=1txNT9VofPITlAmQ3pXcyiBN617cI3jsT" target="_blank" class="btn">⬇ Download PDF</a>
+    <p class="note">Free educational resource for all competitive exam aspirants.</p>
+  </div>
+
+  <div class="pdf-card">
+    <h2>Example PDF: SSC & Banking Notes</h2>
+    <p>Includes previous year question papers, key formulas, and exam tips for SSC & Banking exams.</p>
+    <a href="https://drive.google.com/file/d/1txNT9VofPITlAmQ3pXcyiBN617cI3jsT/view?usp=sharing" target="_blank" class="btn">👁 View PDF</a>
+    <a href="https://drive.google.com/uc?export=download&id=1txNT9VofPITlAmQ3pXcyiBN617cI3jsT" target="_blank" class="btn">⬇ Download PDF</a>
+    <p class="note">Direct access without login or registration.</p>
+  </div>
+
+  <div class="pdf-card">
+    <h2>Example PDF: State Level Exam Material</h2>
+    <p>Study material for Bihar Police, RRB, and other state-level exams. Previous year papers & important PDFs included.</p>
+    <a href="https://drive.google.com/file/d/1txNT9VofPITlAmQ3pXcyiBN617cI3jsT/view?usp=sharing" target="_blank" class="btn">👁 View PDF</a>
+    <a href="https://drive.google.com/uc?export=download&id=1txNT9VofPITlAmQ3pXcyiBN617cI3jsT" target="_blank" class="btn">⬇ Download PDF</a>
+    <p class="note">Free for educational purposes only.</p>
+  </div>
+
+</div>
+
+<script>
+  // Back button handling
+  window.onpopstate = function(event) {
+    alert("Press confirmed: You are leaving the PDF section.");
+  };
+  history.pushState({page:1}, "", "");
+</script>
+
+</body>
+</html>
